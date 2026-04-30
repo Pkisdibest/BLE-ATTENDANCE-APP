@@ -1,0 +1,1 @@
+ D:\\AttendanceApp\\.dart_tool\\flutter_build\\af405e1ae1295f6766183749c8c8b629\\native_assets.json: 
